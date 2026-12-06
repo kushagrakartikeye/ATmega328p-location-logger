@@ -8,6 +8,8 @@ An embedded C location-tracking system built around the **ATmega328P**. A hardwa
 
 ---
 
+https://github.com/user-attachments/assets/46239427-36a5-4f20-903a-f7c0920adfe1
+
 ## Table of Contents
 
 1. [System Concept](#system-concept)
