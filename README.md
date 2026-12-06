@@ -229,7 +229,3 @@ Suggested modular layout using AVR-GCC (`avr-libc`) with direct register-level p
 - **Storage:** Add an SPI `W25Q` flash chip or microSD card if you need thousands of log points instead of 1 KB of EEPROM.
 
 ---
-
-## License
-
-Add your license here (e.g. MIT).
